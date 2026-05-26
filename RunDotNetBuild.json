@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "RunDotNetBuildTool",
+  "description": "Exposes the host machine's 'dotnet build' CLI tool to compile and verify a C# codebase.",
+  "properties": {
+    "function": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "const": "RunDotNetBuild"
+        },
+        "description": {
+          "type": "string",
+          "const": "Executes a local compilation check on a target .NET project folder using the dotnet CLI tool. Returns a string containing the build log, warning counts, and explicit compiler errors."
+        },
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "projectDirectoryPath": {
+              "type": "string",
+              "description": "The absolute file system path to the directory containing the solution (.sln) or project file (.csproj) to compile."
+            },
+            "buildConfiguration": {
+              "type": "string",
+              "enum": ["Debug", "Release"],
+              "default": "Debug",
+              "description": "The compiler target configuration. Use 'Debug' to maintain full diagnostics symbols for analysis."
+            },
+            "noRestore": {
+              "type": "boolean",
+              "default": false,
+              "description": "Set to true to skip implicit NuGet package restoration loops if network isolation is preferred."
+            }
+          },
+          "required": ["projectDirectoryPath"]
+        }
+      },
+      "required": ["name", "description", "parameters"]
+    }
+  }
+}
