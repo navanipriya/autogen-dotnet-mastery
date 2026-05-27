@@ -19,6 +19,8 @@ The runtime environment must programmatically enforce the following state transi
 | [QaAgent]         | (If Build Passes) | [User / Terminal] |
 +-------------------+-------------------+-------------------+
 
+```
+
 ## 3. Rules of Engagement & Edge Logic
 
 * **The Anti-Bypass Rule:** The `EngineerAgent` has no outbound edge to the `User`. It is structurally impossible for the engineer to deliver unverified code directly to the client interface. All outputs must pass through the quality gate.
