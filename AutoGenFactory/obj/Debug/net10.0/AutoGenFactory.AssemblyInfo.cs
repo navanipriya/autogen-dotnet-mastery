@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoGenFactory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60673d84fb5cb74703d0caa68e037cdc2b4530f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoGenFactory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoGenFactory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
